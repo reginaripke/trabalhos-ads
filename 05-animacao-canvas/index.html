@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animação usando canvas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Animação usando &lt;canvas&gt;</h1>
+    <p class="subtitulo">Círculos que se movem e mudam de cor ao longo do tempo. Clique em um círculo para alterar sua cor.</p>
+
+    <div class="area-canvas">
+      <canvas id="canvasAnimacao" width="600" height="380"></canvas>
+    </div>
+
+    <div class="controles">
+      <button id="btnPausar">Pausar</button>
+      <button id="btnReiniciar">Reiniciar</button>
+      <span class="contador">Objetos na tela: <span id="contadorObjetos">0</span></span>
+    </div>
+
+    <p class="dica">Dica: clique em qualquer círculo da animação para mudar a cor dele imediatamente.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
