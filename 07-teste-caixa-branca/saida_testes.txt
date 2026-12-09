@@ -1,0 +1,21 @@
+--- Caso de teste 1 ---
+Caminho testado   : valor <= saldo (saque realizado pelo saldo)
+Entrada           : valor=800, saldo=1000, limite_credito=500
+Resultado esperado: status=True
+Resultado obtido  : status=True, saldo_final=200, limite_final=500
+Teste passou?     : SIM
+
+--- Caso de teste 2 ---
+Caminho testado   : valor > saldo e valor <= limite_credito (saque realizado pelo credito)
+Entrada           : valor=600, saldo=300, limite_credito=1000
+Resultado esperado: status=True
+Resultado obtido  : status=True, saldo_final=300, limite_final=400
+Teste passou?     : SIM
+
+--- Caso de teste 3 ---
+Caminho testado   : valor > saldo e valor > limite_credito (saque nao realizado)
+Entrada           : valor=1000, saldo=300, limite_credito=200
+Resultado esperado: status=False
+Resultado obtido  : status=False, saldo_final=300, limite_final=200
+Teste passou?     : SIM
+
