@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Tabuada Interativo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Elemento <main> agrupa todo o conteúdo principal da página -->
+  <main class="container">
+    <h1>Gerador de Tabuada Interativo</h1>
+    <p class="subtitulo">Escolha um número entre 1 e 10 para ver a tabuada completa.</p>
+
+    <!-- Formulário simples: campo numérico + botão. Os atributos min e max -->
+    <!-- restringem a faixa aceita diretamente no HTML (validação do navegador), -->
+    <!-- e o script.js faz uma segunda validação em JavaScript, mais confiável. -->
+    <div class="formulario">
+      <label for="numeroInput">Número (1 a 10):</label>
+      <input type="number" id="numeroInput" min="1" max="10" placeholder="Ex: 7">
+      <button id="btnGerar">Gerar Tabuada</button>
+    </div>
+
+    <!-- Parágrafo vazio usado pelo script.js para exibir mensagens de erro -->
+    <!-- quando o número informado está fora do intervalo permitido -->
+    <p id="mensagemErro" class="erro"></p>
+
+    <!-- Seção vazia onde o script.js insere, via JavaScript, o título e as -->
+    <!-- dez linhas da tabuada calculada (conteúdo gerado dinamicamente) -->
+    <section id="resultado" class="resultado"></section>
+  </main>
+
+  <!-- Script carregado ao final do <body> para garantir que todos os elementos -->
+  <!-- HTML acima já existam na página no momento em que o JavaScript é executado -->
+  <script src="script.js"></script>
+</body>
+</html>
