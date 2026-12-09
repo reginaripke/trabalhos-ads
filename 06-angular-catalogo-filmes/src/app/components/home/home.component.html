@@ -1,0 +1,42 @@
+<section class="home">
+  <h2>Catálogo de Filmes</h2>
+  <p>Esta página inicial demonstra, na prática, três formas de <em>data binding</em> do Angular: interpolação, vinculação de evento e vinculação bidirecional.</p>
+
+  <!-- Vinculação de evento: (click) chama incrementar() a cada clique -->
+  <!-- Interpolação: {{ contador }} exibe o valor atual da propriedade no HTML -->
+  <div class="bloco">
+    <h3>Vinculação de evento e interpolação</h3>
+    <p>Você clicou <strong>{{ contador }}</strong> vez(es) no botão abaixo.</p>
+    <button type="button" (click)="incrementar()">Clicar aqui</button>
+  </div>
+
+  <!-- Vinculação bidirecional: [(ngModel)] mantém nomeDigitado sincronizado   -->
+  <!-- com o campo de texto nos dois sentidos (digitou no campo -> atualiza a  -->
+  <!-- variável; variável muda -> atualiza o campo).                          -->
+  <!-- *ngIf só renderiza o parágrafo de saudação quando nomeDigitado não está vazio -->
+  <div class="bloco">
+    <h3>Vinculação bidirecional (two-way binding)</h3>
+    <label class="campo">
+      Digite seu nome:
+      <input type="text" [(ngModel)]="nomeDigitado" name="nome" placeholder="Seu nome">
+    </label>
+    <p *ngIf="nomeDigitado">Olá, {{ nomeDigitado }}! Bem-vindo(a) ao catálogo.</p>
+  </div>
+
+  <!-- *ngFor: diretiva estrutural que repete o <li> uma vez para cada item do array filmes -->
+  <!-- (click): seleciona o filme clicado chamando selecionar(filme)                         -->
+  <!-- [class.selecionado]: aplica a classe CSS "selecionado" somente no item cujo título     -->
+  <!-- é igual a filmeSelecionado, destacando-o visualmente                                   -->
+  <div class="bloco">
+    <h3>Lista de filmes (*ngFor)</h3>
+    <ul class="lista-filmes">
+      <li
+        *ngFor="let filme of filmes"
+        (click)="selecionar(filme)"
+        [class.selecionado]="filme.titulo === filmeSelecionado">
+        {{ filme.titulo }} ({{ filme.ano }})
+      </li>
+    </ul>
+    <p *ngIf="filmeSelecionado">Filme selecionado: <strong>{{ filmeSelecionado }}</strong></p>
+  </div>
+</section>
