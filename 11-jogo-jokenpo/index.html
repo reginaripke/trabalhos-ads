@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo de Jokenpô</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Jogo de Jokenpô</h1>
+    <p class="subtitulo">Escolha pedra, papel ou tesoura e jogue contra o computador.</p>
+
+    <div class="escolhas">
+      <button class="opcao" data-escolha="pedra">
+        <span class="emoji">✊</span>
+        <span>Pedra</span>
+      </button>
+      <button class="opcao" data-escolha="papel">
+        <span class="emoji">✋</span>
+        <span>Papel</span>
+      </button>
+      <button class="opcao" data-escolha="tesoura">
+        <span class="emoji">✌️</span>
+        <span>Tesoura</span>
+      </button>
+    </div>
+
+    <div class="mesa-jogo">
+      <div class="jogador-area">
+        <span class="rotulo">Você</span>
+        <div id="escolhaJogador" class="carta">?</div>
+      </div>
+      <div class="versus">VS</div>
+      <div class="jogador-area">
+        <span class="rotulo">Computador</span>
+        <div id="escolhaComputador" class="carta">?</div>
+      </div>
+    </div>
+
+    <p id="resultado" class="resultado">Faça sua escolha para começar.</p>
+
+    <div class="placar">
+      <span>Vitórias: <span id="placarVitorias">0</span></span>
+      <span>Empates: <span id="placarEmpates">0</span></span>
+      <span>Derrotas: <span id="placarDerrotas">0</span></span>
+    </div>
+
+    <button id="btnReiniciar" class="btn-reiniciar">Reiniciar</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
