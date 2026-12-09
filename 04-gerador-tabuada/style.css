@@ -1,0 +1,124 @@
+/* box-sizing: border-box faz com que padding e borda sejam contados dentro
+   da largura/altura definidas, evitando que os elementos "estourem" o
+   tamanho esperado */
+* {
+  box-sizing: border-box;
+}
+
+/* Centraliza o cartão principal na tela e define a fonte usada em toda a página */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f4f7;
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+/* Cartão branco que envolve todo o conteúdo (título, formulário e resultado) */
+.container {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  padding: 32px 40px 48px;
+  width: 100%;
+  max-width: 560px;
+}
+
+h1 {
+  text-align: center;
+  color: #1d4ed8;
+  margin-bottom: 4px;
+  font-size: 26px;
+}
+
+.subtitulo {
+  text-align: center;
+  color: #4b5563;
+  margin-top: 0;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+
+/* Alinha label, campo e botão lado a lado, centralizados */
+.formulario {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.formulario label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+#numeroInput {
+  width: 90px;
+  padding: 8px 10px;
+  border: 1px solid #c7ccd4;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+#btnGerar {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 18px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Escurece o botão ao passar o mouse, dando retorno visual de interação */
+#btnGerar:hover {
+  background-color: #1636a1;
+}
+
+/* Estilo da mensagem de validação exibida pelo script.js quando o número
+   informado está fora do intervalo permitido */
+.erro {
+  color: #b91c1c;
+  text-align: center;
+  min-height: 20px;
+  font-size: 14px;
+  margin: 10px 0 0;
+}
+
+.resultado {
+  margin-top: 20px;
+}
+
+.resultado h2 {
+  text-align: center;
+  color: #1f2937;
+  font-size: 19px;
+  margin-bottom: 14px;
+}
+
+/* Cada linha da tabuada criada dinamicamente pelo script.js recebe esta classe;
+   display:flex com justify-content:space-between separa a operação (ex: "7 x 3")
+   do resultado nas extremidades da linha */
+.linha-tabuada {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 14px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 16px;
+}
+
+/* Listras zebradas: destaca as linhas ímpares com um fundo levemente diferente,
+   facilitando a leitura da tabuada */
+.linha-tabuada:nth-child(odd) {
+  background-color: #f8fafc;
+}
+
+/* Destaca em azul e negrito o valor calculado de cada multiplicação */
+.linha-tabuada .resultado-valor {
+  font-weight: bold;
+  color: #1d4ed8;
+}
