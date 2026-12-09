@@ -1,0 +1,31 @@
+digraph CFG {
+  rankdir=TB;
+  bgcolor="transparent";
+  nodesep=0.6;
+  ranksep=0.55;
+  node [fontname="Arial", fontsize=13, color="#000000", fontcolor="#1f2937"];
+  edge [fontname="Arial", fontsize=11, color="#000000", fontcolor="#1f2937"];
+
+  inicio   [shape=ellipse, style=filled, fillcolor="#e5e7eb", label="Início"];
+  atrib    [shape=box, style="rounded,filled", fillcolor="#ffffff", label="status = False"];
+  dec1     [shape=diamond, style=filled, fillcolor="#fef9c3", label="valor <= saldo ?"];
+  blocoA   [shape=box, style="rounded,filled", fillcolor="#ffffff", label="saldo = saldo - valor\nstatus = True"];
+  dec2     [shape=diamond, style=filled, fillcolor="#fef9c3", label="valor <= limite_credito ?"];
+  blocoB   [shape=box, style="rounded,filled", fillcolor="#ffffff", label="limite_credito = limite_credito - valor\nstatus = True"];
+  conv     [shape=point, width=0.14, color="#000000", label=""];
+  retorno  [shape=box, style="rounded,filled", fillcolor="#ffffff", label="return status, saldo, limite_credito"];
+  fim      [shape=ellipse, style=filled, fillcolor="#e5e7eb", label="Fim"];
+
+  { rank=same; blocoA; dec2; }
+
+  inicio -> atrib;
+  atrib -> dec1;
+  dec1 -> blocoA [label="Sim (True)"];
+  dec1 -> dec2 [label="Não (False)"];
+  blocoA -> conv [arrowhead=none];
+  dec2 -> blocoB [label="Sim (True)"];
+  dec2 -> conv [label="Não (False)", arrowhead=none];
+  blocoB -> conv [arrowhead=none];
+  conv -> retorno;
+  retorno -> fim;
+}
