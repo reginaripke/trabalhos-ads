@@ -1,0 +1,107 @@
+ALGORITMO FilaAtendimentoClinica
+
+DECLARAÇÃO DE VARIÁVEIS
+    fila: VETOR de REGISTRO
+        nome: TEXTO
+        cpf: TEXTO
+    FIM_REGISTRO
+    i: INTEIRO
+    paciente_atual: REGISTRO
+
+INÍCIO
+    // Inicialização da estrutura
+    fila ← VETOR_VAZIO
+
+    ESCREVER("=== SISTEMA DE FILA DE ATENDIMENTO ===")
+    ESCREVER("=== CLÍNICA VIDA+ ===")
+    ESCREVER("")
+    ESCREVER("--- CADASTRO DE PACIENTES NA FILA ---")
+    ESCREVER("")
+
+    // Loop para inserir 3 pacientes na fila
+    PARA i DE 1 ATÉ 3 FAÇA
+        ESCREVER("Paciente ", i, ":")
+        ESCREVER("Nome: ")
+        LER(paciente_atual.nome)
+        ESCREVER("CPF: ")
+        LER(paciente_atual.cpf)
+
+        // Insere paciente no final da fila (enfileirar)
+        INSERIR_FINAL(fila, paciente_atual)
+        ESCREVER("✓ Paciente adicionado à fila")
+        ESCREVER("")
+    FIM_PARA
+
+    // Exibe estado atual da fila antes do atendimento
+    ESCREVER("--- FILA DE ATENDIMENTO ATUAL ---")
+    ESCREVER("Total de pacientes aguardando: ", TAMANHO(fila))
+    ESCREVER("")
+
+    PARA i DE 1 ATÉ TAMANHO(fila) FAÇA
+        ESCREVER("Posição ", i, ": ", fila[i].nome, " - CPF: ", fila[i].cpf)
+    FIM_PARA
+
+    ESCREVER("")
+    ESCREVER("--- CHAMANDO PARA ATENDIMENTO ---")
+
+    // Remove o primeiro paciente da fila (desenfileirar)
+    SE TAMANHO(fila) > 0 ENTÃO
+        paciente_atual ← REMOVER_INICIO(fila)
+        ESCREVER("Atendendo agora: ", paciente_atual.nome)
+        ESCREVER("CPF: ", paciente_atual.cpf)
+    SENÃO
+        ESCREVER("Fila vazia! Nenhum paciente para atender.")
+    FIM_SE
+
+    ESCREVER("")
+    ESCREVER("--- FILA APÓS PRIMEIRO ATENDIMENTO ---")
+    ESCREVER("Pacientes ainda aguardando: ", TAMANHO(fila))
+    ESCREVER("")
+
+    // Mostra quem ainda permanece na fila
+    SE TAMANHO(fila) > 0 ENTÃO
+        PARA i DE 1 ATÉ TAMANHO(fila) FAÇA
+            ESCREVER("Posição ", i, ": ", fila[i].nome, " - CPF: ", fila[i].cpf)
+        FIM_PARA
+    SENÃO
+        ESCREVER("Fila vazia! Todos os pacientes já foram atendidos.")
+    FIM_SE
+FIM_ALGORITMO
+
+
+-- Exemplo de execução do algoritmo (três pacientes fictícios) --
+
+=== SISTEMA DE FILA DE ATENDIMENTO ===
+=== CLÍNICA VIDA+ ===
+
+--- CADASTRO DE PACIENTES NA FILA ---
+
+Paciente 1:
+Nome: Ana Costa
+CPF: 123.456.789-00
+✓ Paciente adicionado à fila
+
+Paciente 2:
+Nome: Carlos Mendes
+CPF: 987.654.321-00
+✓ Paciente adicionado à fila
+
+Paciente 3:
+Nome: Beatriz Lima
+CPF: 456.789.123-00
+✓ Paciente adicionado à fila
+
+--- FILA DE ATENDIMENTO ATUAL ---
+Total de pacientes aguardando: 3
+Posição 1: Ana Costa - CPF: 123.456.789-00
+Posição 2: Carlos Mendes - CPF: 987.654.321-00
+Posição 3: Beatriz Lima - CPF: 456.789.123-00
+
+--- CHAMANDO PARA ATENDIMENTO ---
+Atendendo agora: Ana Costa
+CPF: 123.456.789-00
+
+--- FILA APÓS PRIMEIRO ATENDIMENTO ---
+Pacientes ainda aguardando: 2
+Posição 1: Carlos Mendes - CPF: 987.654.321-00
+Posição 2: Beatriz Lima - CPF: 456.789.123-00
