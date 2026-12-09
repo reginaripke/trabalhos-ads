@@ -1,0 +1,17 @@
+<!-- Cabeçalho fixo com o título (interpolação) e o menu de navegação -->
+<header class="topo">
+  <h1>{{ titulo }}</h1>
+  <nav>
+    <!-- routerLink troca de rota sem recarregar o navegador -->
+    <!-- routerLinkActive adiciona a classe "ativo" ao link da rota atualmente aberta -->
+    <!-- [routerLinkActiveOptions]="{ exact: true }" evita que "Início" fique marcado -->
+    <!-- como ativo quando a rota aberta é "/sobre" -->
+    <a routerLink="/" routerLinkActive="ativo" [routerLinkActiveOptions]="{ exact: true }">Início</a>
+    <a routerLink="/sobre" routerLinkActive="ativo">Sobre</a>
+  </nav>
+</header>
+
+<main>
+  <!-- router-outlet marca o local onde o Angular renderiza o componente da rota ativa -->
+  <router-outlet></router-outlet>
+</main>
