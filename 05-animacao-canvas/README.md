@@ -3,6 +3,8 @@
 Disciplina: Desenvolvimento em JavaScript
 Tecnologias: HTML5 Canvas, CSS, JavaScript (requestAnimationFrame)
 
+**Demo ao vivo:** https://reginaripke.github.io/trabalhos-ads/05-animacao-canvas/
+
 ## O que foi pedido
 
 Desenvolver um projeto interativo que utilize APIs do navegador para manipular gráficos, aplicando o elemento `<canvas>` em conjunto com `requestAnimationFrame()` para criar uma animação.
