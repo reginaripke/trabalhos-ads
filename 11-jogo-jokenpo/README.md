@@ -3,6 +3,8 @@
 Disciplina: Desenvolvimento em JavaScript
 Tecnologias: HTML5, CSS (animações e eventos), JavaScript (eventos em nível de página)
 
+**Demo ao vivo:** https://reginaripke.github.io/trabalhos-ads/11-jogo-jokenpo/
+
 ## O que foi pedido
 
 Desenvolver um projeto interativo que utilize eventos de CSS e HTML5 para criar uma experiência dinâmica e envolvente: um jogo de Jokenpô no qual o usuário escolhe entre pedra, papel ou tesoura para competir contra o computador.
