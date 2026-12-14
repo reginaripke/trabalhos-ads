@@ -3,6 +3,8 @@
 Disciplina: Desenvolvimento em JavaScript
 Tecnologias: HTML, CSS, JavaScript (estruturas de repetição)
 
+**Demo ao vivo:** https://reginaripke.github.io/trabalhos-ads/04-gerador-tabuada/
+
 ## O que foi pedido
 
 Compreender e aplicar a estrutura de repetição `for` em JavaScript, utilizando-a para calcular e exibir dinamicamente a tabuada de um número escolhido pelo usuário, entre 1 e 10.
