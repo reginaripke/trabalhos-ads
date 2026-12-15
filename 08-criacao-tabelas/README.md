@@ -16,6 +16,41 @@ Criar uma tabela `funcionarios` (id, nome, departamento, salário, data de admis
 - Agrupamento e ordenação: total de salários por departamento, do maior para o menor (`GROUP BY` + `ORDER BY`).
 - Consulta com `LIKE` (funcionários cujo nome começa com uma letra específica).
 
+## Evidência de execução
+
+Saída real do `script.sql` executado em um banco MariaDB/MySQL local:
+
+```text
++----+-----------------+--------------+---------+---------------+
+| id | nome            | departamento | salario | data_admissao |
++----+-----------------+--------------+---------+---------------+
+|  2 | Bruno Alves     | TI           | 6200.00 | 2019-07-01    |
+|  3 | Rafael Teixeira | TI           | 5800.00 | 2020-01-10    |
++----+-----------------+--------------+---------+---------------+
++----------------------+--------------------+
+| Nome do Funcionário | Área de Atuação |
++----------------------+--------------------+
+| CARLA LOPES          | Financeiro         |
+| BRUNO ALVES          | TI                 |
+| RAFAEL TEIXEIRA      | TI                 |
+| DEBORA SANTOS        | Marketing          |
+| AMANDA CABRAL        | Financeiro         |
+| CAROL ELIESE         | Marketing          |
++----------------------+--------------------+
++--------------+----------------+
+| departamento | total_salarios |
++--------------+----------------+
+| TI           |       12000.00 |
+| Financeiro   |        9700.00 |
+| Marketing    |        9400.00 |
++--------------+----------------+
++----+---------------+--------------+---------+---------------+
+| id | nome          | departamento | salario | data_admissao |
++----+---------------+--------------+---------+---------------+
+|  5 | Amanda Cabral | Financeiro   | 4700.00 | 2022-02-14    |
++----+---------------+--------------+---------+---------------+
+```
+
 ## Resposta à questão avaliativa
 
 **Pergunta:** Durante o desenvolvimento da tabela `funcionarios` e das consultas relacionadas (seleções, filtros condicionais, funções de agregação, manipulação de strings, ordenação e agrupamento), por que é importante dominar esses tipos de consultas em sistemas de gestão de dados como o proposto nesta atividade?
