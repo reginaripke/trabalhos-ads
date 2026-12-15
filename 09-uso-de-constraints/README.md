@@ -14,6 +14,32 @@ A partir da tabela `funcionarios` da atividade anterior, praticar inserção, at
 - Exclusão de dados: remoção dos funcionários de um departamento (`DELETE` com `WHERE`).
 - Modificação de estrutura: adição da coluna `email` (`ALTER TABLE ... ADD`), alteração do tipo da coluna `salario` de `DECIMAL` para `FLOAT` (`MODIFY COLUMN`), e remoção da coluna `data_admissao` (`DROP COLUMN`).
 - Preenchimento dos e-mails e aplicação de uma constraint `UNIQUE` sobre a coluna `email`.
+## Evidência de execução
+
+Saída real do `script.sql` executado em um banco MariaDB/MySQL local, mostrando a estrutura final da tabela (com a constraint `UNIQUE` em `email`) e os dados após inserções, atualização, exclusão e alteração de estrutura:
+
+```text
++--------------+--------------+------+-----+---------+----------------+
+| Field        | Type         | Null | Key | Default | Extra          |
++--------------+--------------+------+-----+---------+----------------+
+| id           | int(11)      | NO   | PRI | NULL    | auto_increment |
+| nome         | varchar(100) | YES  |     | NULL    |                |
+| departamento | varchar(50)  | YES  |     | NULL    |                |
+| salario      | float        | YES  |     | NULL    |                |
+| email        | varchar(100) | YES  | UNI | NULL    |                |
++--------------+--------------+------+-----+---------+----------------+
++----+----------------+--------------+---------+----------------------------+
+| id | nome           | departamento | salario | email                      |
++----+----------------+--------------+---------+----------------------------+
+|  1 | Carla Lopes    | Financeiro   |    5500 | carla.lopes@empresa.com    |
+|  4 | Debora Santos  | Marketing    |    4500 | debora.santos@empresa.com  |
+|  5 | Amanda Cabral  | Financeiro   |    4700 | amanda.cabral@empresa.com  |
+|  6 | Carol Eliese   | Marketing    |    4900 | carol.eliese@empresa.com   |
+|  7 | Fernanda Alves | Financeiro   |    5200 | fernanda.alves@empresa.com |
+|  8 | Lucas Martins  | Marketing    |    4800 | lucas.martins@empresa.com  |
++----+----------------+--------------+---------+----------------------------+
+```
+
 
 ## Resposta à questão avaliativa
 
