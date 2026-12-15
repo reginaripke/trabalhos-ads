@@ -19,6 +19,140 @@ Propor um conjunto de soluções tecnológicas para informatizar gradualmente os
 
 **5. Diagrama de casos de uso (UML)** — consolida os atores (secretária e médico) e suas funcionalidades: a secretária concentra seis casos de uso ligados a cadastros e agendamentos (com relações de extensão entre Agendar/Confirmar Consulta e Cadastrar Paciente), e o médico tem Gerar Receita, que sempre inclui Imprimir Receita.
 
+## Evidência de execução
+
+Saída real do `cadastro_pacientes.py` executado com um roteiro de entradas simulado (cadastro de 3 pacientes, consulta de estatísticas, busca por nome e listagem completa):
+
+```text
+****************************************
+ BEM-VINDO À CLÍNICA VIDA+
+ Sistema de Cadastro de Pacientes
+****************************************
+
+========================================
+=== SISTEMA CLÍNICA VIDA+ ===
+========================================
+1. Cadastrar paciente
+2. Ver estatísticas
+3. Buscar paciente
+4. Listar todos os pacientes
+5. Sair
+========================================
+
+Escolha uma opção: 
+--- CADASTRO DE PACIENTE ---
+Nome do paciente: Idade: Telefone: 
+✓ Paciente cadastrado com sucesso!
+
+========================================
+=== SISTEMA CLÍNICA VIDA+ ===
+========================================
+1. Cadastrar paciente
+2. Ver estatísticas
+3. Buscar paciente
+4. Listar todos os pacientes
+5. Sair
+========================================
+
+Escolha uma opção: 
+--- CADASTRO DE PACIENTE ---
+Nome do paciente: Idade: Telefone: 
+✓ Paciente cadastrado com sucesso!
+
+========================================
+=== SISTEMA CLÍNICA VIDA+ ===
+========================================
+1. Cadastrar paciente
+2. Ver estatísticas
+3. Buscar paciente
+4. Listar todos os pacientes
+5. Sair
+========================================
+
+Escolha uma opção: 
+--- CADASTRO DE PACIENTE ---
+Nome do paciente: Idade: Telefone: 
+✓ Paciente cadastrado com sucesso!
+
+========================================
+=== SISTEMA CLÍNICA VIDA+ ===
+========================================
+1. Cadastrar paciente
+2. Ver estatísticas
+3. Buscar paciente
+4. Listar todos os pacientes
+5. Sair
+========================================
+
+Escolha uma opção: 
+--- ESTATÍSTICAS DA CLÍNICA ---
+Total de pacientes cadastrados: 3
+Idade média dos pacientes: 33.0 anos
+Paciente mais novo: Ana Carolina Souza (7 anos)
+Paciente mais velho: João Pedro Oliveira (58 anos)
+
+========================================
+=== SISTEMA CLÍNICA VIDA+ ===
+========================================
+1. Cadastrar paciente
+2. Ver estatísticas
+3. Buscar paciente
+4. Listar todos os pacientes
+5. Sair
+========================================
+
+Escolha uma opção: 
+--- BUSCAR PACIENTE ---
+Digite o nome do paciente: 
+1 paciente(s) encontrado(s):
+
+Nome: Maria Silva Santos
+Idade: 34 anos
+Telefone: 11987654321
+
+
+========================================
+=== SISTEMA CLÍNICA VIDA+ ===
+========================================
+1. Cadastrar paciente
+2. Ver estatísticas
+3. Buscar paciente
+4. Listar todos os pacientes
+5. Sair
+========================================
+
+Escolha uma opção: 
+--- LISTA DE PACIENTES ---
+Total: 3 paciente(s)
+
+1. Maria Silva Santos
+   Idade: 34 anos
+   Telefone: 11987654321
+
+2. João Pedro Oliveira
+   Idade: 58 anos
+   Telefone: 11976543210
+
+3. Ana Carolina Souza
+   Idade: 7 anos
+   Telefone: 11965432109
+
+
+========================================
+=== SISTEMA CLÍNICA VIDA+ ===
+========================================
+1. Cadastrar paciente
+2. Ver estatísticas
+3. Buscar paciente
+4. Listar todos os pacientes
+5. Sair
+========================================
+
+Escolha uma opção: 
+Encerrando sistema...
+Obrigado por utilizar o Sistema Clínica Vida+!
+```
+
 ## Conclusão
 
 O projeto permitiu aplicar, de forma conjunta, conhecimentos normalmente trabalhados isoladamente ao longo do curso: o Scrum tornou visível o andamento sprint a sprint, a implementação em Python consolidou práticas de programação estruturada com listas e dicionários, a modelagem das regras de acesso reforçou o uso de lógica booleana na especificação de regras de negócio, o algoritmo de fila aplicou uma estrutura de dados clássica a um problema real de atendimento, e o diagrama de casos de uso organizou visualmente as funcionalidades do sistema para etapas futuras de desenvolvimento.
